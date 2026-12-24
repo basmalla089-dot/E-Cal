@@ -1,2 +1,17 @@
-# E-Cal
-qu'est-ce qui pèse le plus dans ma semaine ? Le programme demande vos trajets, vos repas, l'usage de votre ordinateur et vos achats de vêtements, puis affiche le total, le poste principal et un conseil. La fabrication de l'ordinateur est répartie sur sa durée de vie, et les achats annuels de vêtements sont ramenés à une semaine
+Calculatrice écologique étudiante
+
+Programme Python en console qui estime l’empreinte carbone d’une semaine : trajets, repas, ordinateur et vêtements. Il conserve un historique et indique le poste principal.
+
+Lancer le programme
+
+Python 3.8 ou plus, sans bibliothèque à installer :
+
+python calculatrice.py
+Sources et limites
+Transports et repas : Impact CO2 (ADEME).
+Ordinateur, électricité et vêtements : ordres de grandeur et hypothèses, à vérifier.
+Les résultats sont des estimations pédagogiques.
+Améliorations prévues
+Graphiques avec matplotlib
+Objectif hebdomadaire
+Interface Streamlit
